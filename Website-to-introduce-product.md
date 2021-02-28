@@ -3,6 +3,11 @@
 # template & theme
 https://folio.webestica.com/
 
+# tool
+https://www.toolsbug.com/
+https://www.httrack.com/
+https://folio.webestica.com/assets
+
 # content
 https://www.antsomi.com/
 ## service
