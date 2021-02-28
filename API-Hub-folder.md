@@ -1,1 +1,0 @@
-https://github.com/nthanhtung/midas/wiki/API-Hub
