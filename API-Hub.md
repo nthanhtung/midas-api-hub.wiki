@@ -12,4 +12,4 @@ master account to login to the web ui (link to screen 2)
 * docs related to api call
 ### place to get the token to authenticate the master account
 ## screen 3
-* native api authen screen of that api
+* native api authen screen of that api lol
